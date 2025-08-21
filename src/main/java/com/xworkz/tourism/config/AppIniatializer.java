@@ -13,7 +13,6 @@ public class AppIniatializer extends AbstractAnnotationConfigDispatcherServletIn
     protected Class<?>[] getServletConfigClasses() {
         return new Class[]{AppConfig.class};
     }
-
     @Override
     protected String[] getServletMappings() {
         return new String[]{"/"};
